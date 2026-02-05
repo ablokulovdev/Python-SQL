@@ -1,9 +1,10 @@
+
+# databaseni psycopg2 bilan iwlatish 
+
 from psycopg2.pool import SimpleConnectionPool
 from datetime import date
 
 from decouple import config
-
-
 
 pool = SimpleConnectionPool(
     minconn=1,
